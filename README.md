@@ -2,8 +2,6 @@
 
 A low-cost vibration-monitoring prototype that listens for faint mechanical activity in soil or wood. A **piezoelectric disc** senses vibration, an **Arduino Uno** samples it at 8 kHz, and a **Python application** filters the noise, plays the sound live, plots the waveform and FFT spectrum, and logs events.
 
-> This system flags vibration anomalies. It does not identify termites by itself, and any detection must be validated against real termite recordings.
-
 ## How it works
 
 ```
